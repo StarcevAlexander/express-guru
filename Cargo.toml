@@ -1,0 +1,14 @@
+[package]
+name = "express-guru"
+version = "0.1.0"
+edition = "2024"
+description = "Express-style HTTP framework for Rust - method routing with path params, middleware chains, nested routers and a dependency-free HTTP/1.1 server on std::net"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/StarcevAlexander/express-guru"
+homepage = "https://github.com/StarcevAlexander/express-guru"
+readme = "README.md"
+keywords = ["http", "web", "express", "router", "middleware"]
+categories = ["web-programming::http-server", "network-programming"]
+
+[dependencies]
+serde_json = "1"
