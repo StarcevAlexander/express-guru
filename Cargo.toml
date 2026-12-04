@@ -1,6 +1,6 @@
 [package]
 name = "express-guru"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "Express-style HTTP framework for Rust - method routing with path params, middleware chains, nested routers and a dependency-free HTTP/1.1 server on std::net"
 license = "MIT OR Apache-2.0"
